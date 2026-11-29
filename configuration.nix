@@ -53,6 +53,7 @@
   };
 
   environment.sessionVariables = {
+    "TERMINAL" = "kitty";
     "BROWSER" = "qutebrowser";
   };
 
