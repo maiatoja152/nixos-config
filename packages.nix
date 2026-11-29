@@ -48,6 +48,7 @@
     libreoffice
     chromium
     firefox
+    yazi
   ]
   packageGroups;
 }
