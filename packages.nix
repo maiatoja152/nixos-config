@@ -27,6 +27,8 @@
     defaultEditor = true;
   };
 
+  virtualisation.virtualbox.host.enable = true;
+
   environment.systemPackages = with pkgs; let
     packageGroups = [
       # qutebrowser
