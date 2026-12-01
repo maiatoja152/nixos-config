@@ -51,6 +51,7 @@
     chromium
     firefox
     yazi
+    vimix-cursors
   ]
   packageGroups;
 }
