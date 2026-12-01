@@ -34,7 +34,7 @@
       # qutebrowser
       [ qutebrowser python314Packages.adblock ]
       # Neovim plugin dependencies and stuff
-      [ luarocks tree-sitter nodejs ripgrep fd gcc unzip cargo ]
+      [ luarocks tree-sitter nodejs ripgrep fd gcc unzip cargo gnumake ]
     ];
   in
   builtins.foldl' (accumulator: x: accumulator ++ x)
