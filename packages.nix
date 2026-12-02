@@ -52,6 +52,7 @@
     firefox
     yazi
     vimix-cursors
+    wl-clipboard
   ]
   packageGroups;
 }
