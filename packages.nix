@@ -53,6 +53,7 @@
     yazi
     vimix-cursors
     wl-clipboard
+    naps2
   ]
   packageGroups;
 }
