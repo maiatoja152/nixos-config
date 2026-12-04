@@ -54,6 +54,8 @@
     vimix-cursors
     wl-clipboard
     naps2
+    uv
+    python314
   ]
   packageGroups;
 }
