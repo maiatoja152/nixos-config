@@ -41,7 +41,6 @@
   [
     kitty
     anki
-    fuzzel
     stow
     calibre
     thunderbird
