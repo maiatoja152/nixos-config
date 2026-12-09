@@ -3,16 +3,14 @@
 {
   programs.dms-shell.enable = true;
   programs.niri.enable = true;
-  services.greetd = {
+  services.displayManager.dms-greeter = {
     enable = true;
-    restart = true;
-    useTextGreeter = true;
-    settings = {
-      default_session = {
-        user = "greeter";
-	command = "${pkgs.lib.getExe pkgs.tuigreet} --cmd niri-session";
-      };
-    };
+    compositor.name = "niri";
+    configHome = config.users.users."jacob".home;
+  };
+  programs.dsearch = {
+    enable = true;
+    systemd.enable = true;
   };
   programs.git = {
     enable = true;
