@@ -53,8 +53,13 @@
   };
 
   environment.sessionVariables = {
-    "TERMINAL" = "kitty";
-    "BROWSER" = "qutebrowser";
+    "TERMINAL" = pkgs.lib.getExe pkgs.kitty;
+    "BROWSER" = pkgs.lib.getExe pkgs.qutebrowser;
+    "NIRI_CONFIG" =
+        config.users.users."jacob".home
+        + "/.config/niri/hosts/"
+        + config.networking.hostName
+        + "/${config.networking.hostName}.kdl";
   };
 
   programs.ssh.knownHosts = {
