@@ -53,6 +53,7 @@
     naps2
     uv
     python314
+    obs-studio
   ]
   packageGroups;
 }
