@@ -54,6 +54,7 @@
     uv
     python314
     obs-studio
+    heroku
   ]
   packageGroups;
 }
