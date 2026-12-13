@@ -58,6 +58,7 @@
     heroku
     papers
     bitwarden-cli
+    glow
   ]
   packageGroups;
 }
