@@ -8,18 +8,18 @@
     [ (modulesPath + "/installer/scan/not-detected.nix")
     ];
 
-  boot.initrd.availableKernelModules = [ "nvme" "xhci_pci" "ahci" "usbhid" "uas" "usb_storage" "sd_mod" ];
+  boot.initrd.availableKernelModules = [ "nvme" "xhci_pci" "ahci" "usb_storage" "usbhid" "sd_mod" ];
   boot.initrd.kernelModules = [ ];
   boot.kernelModules = [ "kvm-amd" ];
   boot.extraModulePackages = [ ];
 
   fileSystems."/" =
-    { device = "/dev/disk/by-uuid/267a2d67-cfb4-47de-9e08-f826f921827f";
+    { device = "/dev/disk/by-uuid/d0cf76ae-18e7-4ecc-8f72-d986acfec1fe";
       fsType = "btrfs";
     };
 
   fileSystems."/nix" =
-    { device = "/dev/disk/by-uuid/267a2d67-cfb4-47de-9e08-f826f921827f";
+    { device = "/dev/disk/by-uuid/d0cf76ae-18e7-4ecc-8f72-d986acfec1fe";
       fsType = "btrfs";
       options = [ "subvol=nix" ];
     };
@@ -29,9 +29,7 @@
       fsType = "ext4";
     };
 
-  swapDevices =
-    [ { device = "/dev/disk/by-uuid/198facae-1c24-4bc3-a1d6-0cc164b3145a"; }
-    ];
+  swapDevices = [ ];
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
   hardware.cpu.amd.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
