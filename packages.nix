@@ -59,6 +59,7 @@
     papers
     bitwarden-cli
     glow
+    pandoc
   ]
   packageGroups;
 }
