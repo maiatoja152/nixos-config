@@ -2,7 +2,7 @@
 
 {
   imports = [
-    ../../configuration.nix
+    ../../base.nix
     ./hardware-configuration.nix
   ];
 
