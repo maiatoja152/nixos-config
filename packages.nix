@@ -57,6 +57,7 @@
     obs-studio
     heroku
     papers
+    bitwarden-cli
   ]
   packageGroups;
 }
