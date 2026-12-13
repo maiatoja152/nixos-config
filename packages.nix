@@ -1,14 +1,14 @@
 { config, pkgs, ... }:
 
 {
-  programs.dms-shell.enable = true;
+  programs.dux-shell.enable = true;
   programs.niri.enable = true;
-  services.displayManager.dms-greeter = {
+  services.displayManager.dux-greeter = {
     enable = true;
     compositor.name = "niri";
     configHome = config.users.users."jacob".home;
   };
-  programs.dsearch = {
+  programs.dux-search = {
     enable = true;
     systemd.enable = true;
   };
