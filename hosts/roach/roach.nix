@@ -6,6 +6,10 @@
     ./hardware-configuration.nix
   ];
 
+  boot.loader.grub.device = "/dev/nvme0n1";
+  # Use provided UUIDs instead of blkid probing (required for btrfs subvolumes)
+  boot.loader.grub.fsIdentifier = "provided";
+
   networking.hostName = "roach";
 
   fileSystems = {
