@@ -12,6 +12,10 @@
     enable = true;
     systemd.enable = true;
   };
+  programs.dux-files = {
+    enable = true;
+    portal.enable = true;
+  };
   programs.git = {
     enable = true;
     config = {
