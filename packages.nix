@@ -63,6 +63,9 @@
     papers
     bitwarden-cli
     pandoc
+    texliveFull
+    librsvg
+    termdown
   ]
   packageGroups;
 }
