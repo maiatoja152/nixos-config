@@ -79,6 +79,11 @@
 
   programs.nix-ld.enable = true;
 
+  fonts.enableDefaultPackages = true;
+  fonts.packages = with pkgs; [
+    nerd-fonts.jetbrains-mono
+  ];
+
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
