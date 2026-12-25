@@ -6,13 +6,6 @@
       ./packages.nix
     ];
 
-  boot.loader.grub = {
-    enable = true;
-    useOSProber = true;
-  };
-
-  # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
-
   networking.hosts = {
     # Block Reddit
     "127.0.0.1" = [ "reddit.com" "www.reddit.com" "old.reddit.com" ];
@@ -86,6 +79,4 @@
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
-
-  system.stateVersion = "26.05";
 }
